@@ -16,4 +16,9 @@
     "dark_mode": true,
     "maintenance_mode": false
   }
+  "logging": {
+    "level": "info",
+    "tag": "history never gets erased"
+    "file_path": "/var/log/app.log"
+  }
 }
