@@ -11,4 +11,9 @@
     "service_a": "sk_live_51MszHuybtUepR",
     "service_b": "88af-92bc-11ed"
   }
+  "features": {
+    "beta_testing": false,
+    "dark_mode": true,
+    "maintenance_mode": false
+  }
 }
