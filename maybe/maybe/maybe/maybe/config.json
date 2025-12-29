@@ -1,0 +1,15 @@
+{
+  "app_name": "CTF-v1",
+  "version": "1.0.4",
+  "environment": "production",
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "user": "db_admin",
+    "pass": "CITSS{g1t_h1st0ry_n3v3r_f0rg3ts}"
+  },
+  "api_keys": {
+    "service_a": "sk_live_51MszHuybtUepR",
+    "service_b": "88af-92bc-11ed"
+  }
+}
